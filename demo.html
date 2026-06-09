@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="text-align: center;">
+        <h1>bulb on off</h1>
+        <button onclick="on()">bulb ON</button>
+
+        <img id="bulb" src="assets/pic_bulboff.gif"Bulb Image">
+
+        <button onclick="off()">bulb OFF</button>
+    </div>
+<script>
+    function on() {
+        document.getElementById("bulb").src = "assets/pic_bulbon.gif";
+    }
+
+    function off() {
+        document.getElementById("bulb").src = "assets/pic_bulboff.gif";
+    }
+</script>
+</body>
+</html>
